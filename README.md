@@ -9,6 +9,16 @@
 
 ---
 
+## 🎥 Quick Demo
+
+See the gateway in action. This shows the interactive demo UI where messages from Client A are instantly fanned out to Client B via Redis Pub/Sub:
+
+<video src="./video.mp4" controls="controls" muted="muted" width="100%"></video>
+
+*(Note: If the video above does not play on GitHub, you can [download/view it here](./video.mp4))*
+
+---
+
 ## Table of Contents
 
 1. [What This Is](#what-this-is)
