@@ -1,0 +1,38 @@
+{
+  "name": "ws-gateway",
+  "version": "1.0.0",
+  "description": "Real-time Multi-tenant WebSocket Gateway with Redis Pub/Sub for horizontal scaling",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "start": "node dist/server.js",
+    "dev": "tsx watch src/server.ts",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "websocket",
+    "redis",
+    "pubsub",
+    "multi-tenant",
+    "gateway",
+    "typescript",
+    "real-time",
+    "horizontal-scaling"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ioredis": "^5.3.2",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/ws": "^8.5.10",
+    "tsx": "^4.11.0",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
